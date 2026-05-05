@@ -1,0 +1,11 @@
+{
+  "Date": "Transaction Date",
+  "Withdrawals": "Debit",
+  "Deposits": "Credit",
+  "Balance": "Running Balance",
+  "Descriptions": "Description",
+  "Desc": "Description",
+  "Details": "Description",
+  "Out": "Debit",
+  "In": "Credit"
+}

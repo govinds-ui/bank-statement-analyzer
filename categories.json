@@ -1,0 +1,25 @@
+{
+  "fixed_keywords": [
+    "rent",
+    "electric",
+    "water",
+    "internet",
+    "verizon",
+    "insurance"
+  ],
+  "discretionary_keywords": [
+    "restaurant",
+    "cafe",
+    "cinema",
+    "doordash",
+    "uber",
+    "amazon"
+  ],
+  "financial_keywords": [
+    "transfer",
+    "fee",
+    "interest",
+    "atm",
+    "overdraft"
+  ]
+}

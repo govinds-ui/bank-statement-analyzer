@@ -1,0 +1,5 @@
+pdfplumber
+pandas
+numpy
+pytesseract
+pdf2image
